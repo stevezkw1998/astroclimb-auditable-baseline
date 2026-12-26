@@ -1,0 +1,13 @@
+id,same_figure,same_paper,related_papers,unrelated_papers,obj_1,obj_2
+toy-a,0,1,0,0,red arc left,red arc right
+toy-b,0,0,1,0,red arc right,arc survey
+toy-c,0,0,0,1,flat field,blue ribbon
+toy-d,0,0,1,0,ring radius,broad ring
+toy-e,0,1,0,0,drift panel north,drift panel south
+toy-f,0,0,0,1,bright mask,inner loop
+toy-g,0,0,1,0,copper orbit,orbit model
+toy-h,0,1,0,0,curve fit a,curve fit b
+toy-i,0,0,0,1,grey pencil,moon index
+toy-j,0,0,1,0,peak flux,flux estimate
+toy-k,0,1,0,0,zoom row left,zoom row right
+toy-l,0,0,0,1,sharp spikes,dull lines

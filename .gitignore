@@ -1,0 +1,20 @@
+# Keep local input files and outputs outside this repository.
+*
+!/.gitignore
+!/.python-version
+!/AGENTS.md
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/SHA256SUMS
+!/baseline.py
+!/evaluate.py
+!/pool.py
+!/test_baseline.py
+!/test_evaluate.py
+!/test_pool.py
+!/examples/
+!/examples/gold.jsonl
+!/examples/predictions.jsonl
+!/examples/synthetic.jsonl
+!/examples/train.csv

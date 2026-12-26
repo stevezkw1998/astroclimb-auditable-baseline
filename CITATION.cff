@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite Zhu and Tan (WASP 2026) when using the evaluation protocol. For the software, include the commit you used."
+type: software
+title: "AstroCLIMB auditable baseline and offline evaluator"
+authors:
+  - name: "stevezkw1998"
+license: MIT
+repository-code: "https://github.com/stevezkw1998/astroclimb-auditable-baseline"
+preferred-citation:
+  type: conference-paper
+  title: "Auditable Multi-View Hosted Multimodal Judging for AstroCLIMB"
+  authors:
+    - given-names: Kewen
+      family-names: Zhu
+    - given-names: Junyuan
+      family-names: Tan
+  collection-title: "Proceedings of the 4th Workshop on Artificial Intelligence for Scientific Publications"
+  publisher:
+    name: "Association for Computational Linguistics"
+  year: 2026
+  month: 11
+  start: 34
+  end: 37
+  doi: "10.18653/2026.wasp-1.5"
+  url: "https://aclanthology.org/2026.wasp-1.5/"
